@@ -24,7 +24,6 @@ truerss {
   plugins = {}
 }
 ``` 
-
 4. Run with `java -jar truerss-${version}.jar`
 
 
@@ -47,6 +46,13 @@ Just download [plugin](https://github.com/truerss?utf8=%E2%9C%93&query=plugin) a
 ### Note for some plugins you should define config don't forget about it
 
 
+# Application uses many memory 
+
+Run application with `-Xmx` setting: `java -jar -Xmx150m truerss-${version}.jar`
+
+# How to regulate number of concurrent updates
+
+with `update-parallelism` setting (default value set to 10)  
 
 
 
