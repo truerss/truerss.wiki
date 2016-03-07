@@ -1,6 +1,6 @@
 # How to install
 
-1. Install java for you OS: [oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+1. Install java for you OS: [oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or [openjdk](http://openjdk.java.net/)
 
 2. Download latest release of Truesrs app: [download](https://github.com/truerss/truerss/releases)
 
