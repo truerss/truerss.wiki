@@ -1,1 +1,4 @@
-![base](https://previews.dropbox.com/p/thumb/AA7-awn7OCdwaH4aZIe631oFROLOjFgMdZqqGNnYxRVsfa-lQg1_x-ltdgAvr_IXhhUlxbk5mV6XdG3h2RIpmiE_gVRD8VCGki-j1egAcgii9WmIrEJnFo_vZTrqNDBLffdFevtNNehAJDCaau-jpNOCvpQEtPP1oelglFtqvtBnN4JI0ID134XpuDM-lJHfNuJDAvySIpalLT_pSfygu1FoRaFFtNETDiSupoE8q1N5dH2D04r8hl_hGE2mH6KfR6OY_IaBJcRZiJcWQAceLFf53F0Svw_UadW-Q03VDXX4Bg52NKEFLRMv4SHx-KFgtToU04btpCi7eGbz8tgL2EWcEXc6LazTZ44UtIFFz4_mpA/p.png?fv_content=true&size_mode=5)
+![base](https://i.imgur.com/QS1KhAW.png)
+![settings](https://i.imgur.com/GVmGtje.png)
+![plugins](https://i.imgur.com/7cHEUMq.png)
+![short_view](https://i.imgur.com/t34ghv5.png)
