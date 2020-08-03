@@ -4,7 +4,9 @@
 
 2. Download latest release of Truesrs app: [download](https://github.com/truerss/truerss/releases)
 
-3. Create sample config
+3. unzip
+
+4. Create a sample config
 
 ```conf
 // Sample config (with sqlite backend)
@@ -24,10 +26,14 @@ truerss {
   plugins = {}
 }
 ``` 
-4. Run with `java -jar truerss-${version}.jar`
+5. Run with `bin/truerss` or `bin/truerss.bat`
+
+6. open `localhost:8000` 
+
+7. enjoy
 
 
-# I want to place config in another place not in default directory 
+# I want to place config in another place, not in the default directory 
 
 ($USER_HOME/.truerss by default)
 
@@ -46,13 +52,11 @@ Just download [plugin](https://github.com/truerss?utf8=%E2%9C%93&query=plugin) a
 ### Note for some plugins you should define config don't forget about it
 
 
-# Application uses many memory 
+# Application uses a lot of memory 
 
 Run application with `-Xmx` setting: `java -jar -Xmx150m truerss-${version}.jar`
 
-# How to regulate number of concurrent updates
 
-with `update-parallelism` setting (default value set to 10)  
 
 
 
